@@ -1,0 +1,24 @@
+
+html,body{overflow-x:hidden;margin:0}body{font-family:Inter,system-ui,sans-serif;background:#eaeaea;color:#33373a}
+img{max-width:100%;height:auto}.elementor-invisible{visibility:visible!important}
+.ah{position:sticky;top:0;z-index:999;background:#111;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px}
+.ah-logo{background:#fff;padding:6px 10px;line-height:0}.ah-logo img{width:190px!important;max-height:64px;object-fit:contain}
+.ah nav{display:flex;flex-wrap:wrap;align-items:center;gap:22px}.ah a,.ah summary,.ah label{color:#fff!important;text-decoration:none;font:700 14px Inter,sans-serif;text-transform:uppercase;cursor:pointer}
+.ah a:hover,.ah a[aria-current]{color:#ed5f40!important}.ah details{position:relative}
+.ah details div{position:absolute;top:32px;left:0;background:#111;min-width:240px;padding:8px 16px;z-index:2}.ah details div a{display:block;padding:10px 0;text-transform:none}
+.ah .ah-cta{background:#a1c615;color:#222!important;padding:14px 26px}#ah-t,.ah label{display:none}
+@media(max-width:1100px){.ah label{display:block;border:1px solid #fff;padding:10px 16px}.ah nav{display:none;width:100%;flex-direction:column;align-items:flex-start}#ah-t:checked~nav{display:flex}.ah details div{position:static}.ah-logo img{width:150px!important}}
+.atl{font:400 17px/1.7 Inter,system-ui,sans-serif!important;color:#33373a!important}
+.atl h1,.atl h2,.atl h3,.atl h4{font-family:Inter,sans-serif!important;color:#2b2f32!important;letter-spacing:-.02em;font-weight:700}
+.atl a:not(.btn){color:#3f5200!important;text-decoration:underline}
+.atl .btn{background:#a1c615!important;color:#222!important;border-radius:0!important;text-transform:uppercase;letter-spacing:1px;font-size:14px}
+.atl article{background:#fff;color:#33373a;padding:20px;box-sizing:border-box}.atl article h3,.atl article h2{color:#2b2f32!important}.atl article a:not(.btn){color:#3f5200!important}
+.atl img{border-radius:0!important}.atl .soft{background:#eaeaea!important}.atl section{background-color:#fff}
+.atl .dark{background:#111!important;color:#fff!important}.atl .dark h2,.atl .dark h3,.atl .dark p,.atl .dark a:not(.btn){color:#fff!important}.atl .dark article{background:#222}.atl .stats b{color:#a1c615!important}
+.atl .pagehero{background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.92)),url(images/atlas-grad-hero.jpg) center/cover!important;color:#fff!important;padding:72px max(20px,calc((100% - 1140px)/2))!important;max-width:none!important;margin:0!important}
+.atl .pagehero h1,.atl .pagehero h2,.atl .pagehero p,.atl .pagehero li,.atl .pagehero a:not(.btn){color:#fff!important}.atl .pagehero .w{padding:0}.atl .pagehero article{color:#33373a}
+.atl .schools{background:#fff;max-width:none;padding:14px 20px}
+.atl .gallery-grid,.atl .gallery-grid>div:only-child{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px}
+.atl .gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover}.atl .extra{max-width:1140px;margin:auto;padding:40px 20px}
+.atl table{display:block;overflow-x:auto}
+@media(max-width:700px){.atl .two,.atl .three{grid-template-columns:1fr!important}.atl section{padding:40px 0}.atl h1{font-size:2rem!important}}
