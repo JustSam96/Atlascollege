@@ -1,0 +1,61 @@
+
+html,body{overflow-x:hidden;margin:0}body{font-family:Inter,system-ui,sans-serif;background:#eaeaea;color:#33373a}
+img{max-width:100%;height:auto}.elementor-invisible{visibility:visible!important}
+.ah{position:sticky;top:0;z-index:999;background:#111;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px}
+.ah-logo{background:#fff;padding:6px 10px;line-height:0}.ah-logo img{width:190px!important;max-height:64px;object-fit:contain}
+.ah nav{display:flex;flex-wrap:wrap;align-items:center;gap:22px}.ah a,.ah summary,.ah label{color:#fff!important;text-decoration:none;font:700 14px Inter,sans-serif;text-transform:uppercase;cursor:pointer}
+.ah a:hover,.ah a[aria-current]{color:#ed5f40!important}.ah details{position:relative}
+.ah details div{position:absolute;top:32px;left:0;background:#111;min-width:240px;padding:8px 16px;z-index:2}.ah details div a{display:block;padding:10px 0;text-transform:none}
+.ah .ah-cta{background:#012967;color:#fff!important;padding:14px 26px}#ah-t,.ah label{display:none}
+@media(max-width:1100px){.ah label{display:block;border:1px solid #fff;padding:10px 16px}.ah nav{display:none;width:100%;flex-direction:column;align-items:flex-start}#ah-t:checked~nav{display:flex}.ah details div{position:static}.ah-logo img{width:150px!important}}
+.atl{font:400 17px/1.7 Inter,system-ui,sans-serif!important;color:#33373a!important}
+.atl h1,.atl h2,.atl h3,.atl h4{font-family:Inter,sans-serif!important;color:#2b2f32!important;letter-spacing:-.02em;font-weight:700}
+.atl a:not(.btn){color:#012967!important;text-decoration:underline}
+.atl .btn{background:#012967!important;color:#fff!important;border-radius:0!important;text-transform:uppercase;letter-spacing:1px;font-size:14px}
+.atl article{background:#fff;color:#33373a;padding:20px;box-sizing:border-box}.atl article h3,.atl article h2{color:#2b2f32!important}.atl article a:not(.btn){color:#012967!important}
+.atl img{border-radius:0!important}.atl .soft{background:#eaeaea!important}.atl section{background-color:#fff}
+.atl .dark{background:#111!important;color:#fff!important}.atl .dark h2,.atl .dark h3,.atl .dark p,.atl .dark a:not(.btn){color:#fff!important}.atl .dark article{background:#222}.atl .stats b{color:#012967!important}
+.atl .pagehero{background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.92)),url(images/atlas-grad-hero.jpg) center/cover!important;color:#fff!important;padding:72px max(20px,calc((100% - 1140px)/2))!important;max-width:none!important;margin:0!important}
+.atl .pagehero h1,.atl .pagehero h2,.atl .pagehero p,.atl .pagehero li,.atl .pagehero a:not(.btn){color:#fff!important}.atl .pagehero .w{padding:0}.atl .pagehero article{color:#33373a}
+.atl .schools{background:#fff;max-width:none;padding:14px 20px}
+.atl .gallery-grid,.atl .gallery-grid>div:only-child{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px}
+.atl .gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover}.atl .extra{max-width:1140px;margin:auto;padding:40px 20px}
+.atl table{display:block;overflow-x:auto}
+@media(max-width:700px){.atl .two,.atl .three{grid-template-columns:1fr!important}.atl section{padding:40px 0}.atl h1{font-size:2rem!important}}
+
+.ah-search{position:relative;flex:1 1 180px;max-width:280px}.ah-search input{width:100%;box-sizing:border-box;padding:10px 16px;border:0;border-radius:24px;font:16px Inter,sans-serif;background:#fff;color:#222}
+.ah-search ul{position:absolute;right:0;top:48px;width:min(340px,90vw);max-height:60vh;overflow:auto;background:#fff;color:#222;list-style:none;margin:0;padding:6px 0;box-shadow:0 8px 24px #0004;z-index:5}.ah-search ul[hidden]{display:none}
+.ah-search li{font:15px Inter,sans-serif}.ah .ah-search li a{display:block;padding:9px 16px;color:#fff!important;text-transform:none}.ah-search li a:hover{background:#e6eefb}.ah-search li small{display:block;font-weight:400;color:#555}.ah-search li:not(:has(a)){padding:10px 16px}
+.atl .schools,.atl .schools nav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:10px!important}.atl .schools{width:100%;box-sizing:border-box;padding:20px!important;margin:0}
+.atl .schools a:not(.btn){text-decoration:none;color:#2b2f32!important;border:1px solid #cfd4d8;border-radius:24px;padding:7px 16px;font-size:14px;line-height:1.4}
+.atl .schools a:not(.btn):hover,.atl .schools a[aria-current]{background:#012967;border-color:#012967}
+.atl article a:not(.btn){text-decoration:none;color:#2b2f32!important}.atl article a:not(.btn):hover{text-decoration:underline}
+.atl article{border:1px solid #e1e4e6;margin:0}
+@media(max-width:1100px){.ah-search{order:3;flex-basis:100%;max-width:none}.ah-search ul{left:0;width:100%}}
+
+.atl.course .prog-hero-outer{background-size:cover!important;background-position:center!important}.course .prog-hero-title{color:#fff!important;font-size:clamp(2rem,4vw,3rem);line-height:1.2}
+.course .pagehero a{display:inline-block;background:#012967;color:#fff!important;padding:12px 24px;margin:0 10px 10px 0;text-decoration:none;font-weight:700}
+.atl.course section:not(.pagehero){padding:40px max(20px,calc((100% - 1000px)/2))}.course .excel-pd-module-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px;margin-bottom:32px}
+.course .excel-pd-units-list{padding:0;list-style:none}.course .excel-pd-unit-item{padding:9px 0;border-bottom:1px solid #e1e4e6}.course .excel-pd-unit-item:before{content:"✓ ";color:#012967;font-weight:700}
+.course .excel-pd-summary-grid,.course .excel-pd-overview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px}
+.atl.course .excel-cta-outer{background:#111;text-align:center}.course .excel-cta-outer h2,.course .excel-cta-outer p{color:#fff!important}.course .excel-cta-outer a{display:inline-block;background:#012967;color:#fff!important;padding:12px 24px;margin:6px;text-decoration:none;font-weight:700}
+.atl.course table{display:table;width:100%;border-collapse:collapse;font-size:15px}.course th,.course td{border:1px solid #d8dcdf;padding:10px;text-align:left;vertical-align:top}.course th{background:#111;color:#fff}
+.course .pr-table-section div:has(>table){overflow-x:auto}
+@media(max-width:700px){.atl.course table{display:block;overflow-x:auto}}
+
+/* Blue theme, rounded corners, search row under the nav */
+.ah .ah-cta{border:1px solid #fff8;border-radius:24px}
+.atl .schools a:not(.btn):hover,.atl .schools a[aria-current],.atl .schools a:not(.btn)[aria-current]{color:#fff!important}
+.atl .stats b,.atl .dark .stats b{color:#8fb4ff!important}
+.atl .dark .stats article b{color:#8fb4ff!important}
+.atl article,.atl .elementor-cta,.atl .elementor-element-populated,.elementor .elementor-element-populated,.elementor .elementor-cta,.elementor-icon-box-wrapper,.atl table,main [style*="background"],main [style*="border:"]{border-radius:16px!important}
+.atl .elementor-cta,.elementor .elementor-cta{overflow:hidden}
+.atl img,.elementor img{border-radius:14px!important}
+.atl .btn,.elementor-button,.course .pagehero a,.atl.course .excel-cta-outer a,main button,main input,main select,main textarea{border-radius:24px!important}
+main textarea{border-radius:16px!important}
+.ah-logo{border-radius:12px}.ah details div{border-radius:12px}.ah-search ul{border-radius:16px}
+.ah .ah-search{order:5;flex:1 0 100%;max-width:640px;margin:0 auto}.ah .ah-search ul{left:0;right:auto;width:100%}
+
+/* Pill-shaped search bar with magnifier icon */
+.ah .ah-search input[type=search]{-webkit-appearance:none!important;appearance:none!important;border:2px solid #c9d6ee!important;border-radius:999px!important;height:48px;width:100%!important;padding:10px 22px 10px 50px!important;margin:0;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23012967' stroke-width='2.5' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m15.5 15.5 5 5'/%3E%3C/svg%3E") no-repeat 18px center/20px 20px!important;color:#222!important;box-sizing:border-box}
+.ah .ah-search input[type=search]:focus{outline:3px solid #8fb4ff;outline-offset:2px}
