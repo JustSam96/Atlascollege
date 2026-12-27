@@ -22,3 +22,23 @@ img{max-width:100%;height:auto}.elementor-invisible{visibility:visible!important
 .atl .gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover}.atl .extra{max-width:1140px;margin:auto;padding:40px 20px}
 .atl table{display:block;overflow-x:auto}
 @media(max-width:700px){.atl .two,.atl .three{grid-template-columns:1fr!important}.atl section{padding:40px 0}.atl h1{font-size:2rem!important}}
+
+.ah-search{position:relative;flex:1 1 180px;max-width:280px}.ah-search input{width:100%;box-sizing:border-box;padding:10px 16px;border:0;border-radius:24px;font:16px Inter,sans-serif;background:#fff;color:#222}
+.ah-search ul{position:absolute;right:0;top:48px;width:min(340px,90vw);max-height:60vh;overflow:auto;background:#fff;color:#222;list-style:none;margin:0;padding:6px 0;box-shadow:0 8px 24px #0004;z-index:5}.ah-search ul[hidden]{display:none}
+.ah-search li{font:15px Inter,sans-serif}.ah .ah-search li a{display:block;padding:9px 16px;color:#222!important;text-transform:none}.ah-search li a:hover{background:#eef5d6}.ah-search li small{display:block;font-weight:400;color:#555}.ah-search li:not(:has(a)){padding:10px 16px}
+.atl .schools,.atl .schools nav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:10px!important}.atl .schools{width:100%;box-sizing:border-box;padding:20px!important;margin:0}
+.atl .schools a:not(.btn){text-decoration:none;color:#2b2f32!important;border:1px solid #cfd4d8;border-radius:24px;padding:7px 16px;font-size:14px;line-height:1.4}
+.atl .schools a:not(.btn):hover,.atl .schools a[aria-current]{background:#a1c615;border-color:#a1c615}
+.atl article a:not(.btn){text-decoration:none;color:#2b2f32!important}.atl article a:not(.btn):hover{text-decoration:underline}
+.atl article{border:1px solid #e1e4e6;margin:0}
+@media(max-width:1100px){.ah-search{order:3;flex-basis:100%;max-width:none}.ah-search ul{left:0;width:100%}}
+
+.atl.course .prog-hero-outer{background-size:cover!important;background-position:center!important}.course .prog-hero-title{color:#fff!important;font-size:clamp(2rem,4vw,3rem);line-height:1.2}
+.course .pagehero a{display:inline-block;background:#a1c615;color:#222!important;padding:12px 24px;margin:0 10px 10px 0;text-decoration:none;font-weight:700}
+.atl.course section:not(.pagehero){padding:40px max(20px,calc((100% - 1000px)/2))}.course .excel-pd-module-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px;margin-bottom:32px}
+.course .excel-pd-units-list{padding:0;list-style:none}.course .excel-pd-unit-item{padding:9px 0;border-bottom:1px solid #e1e4e6}.course .excel-pd-unit-item:before{content:"✓ ";color:#5c7300;font-weight:700}
+.course .excel-pd-summary-grid,.course .excel-pd-overview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px}
+.atl.course .excel-cta-outer{background:#111;text-align:center}.course .excel-cta-outer h2,.course .excel-cta-outer p{color:#fff!important}.course .excel-cta-outer a{display:inline-block;background:#a1c615;color:#222!important;padding:12px 24px;margin:6px;text-decoration:none;font-weight:700}
+.atl.course table{display:table;width:100%;border-collapse:collapse;font-size:15px}.course th,.course td{border:1px solid #d8dcdf;padding:10px;text-align:left;vertical-align:top}.course th{background:#111;color:#fff}
+.course .pr-table-section div:has(>table){overflow-x:auto}
+@media(max-width:700px){.atl.course table{display:block;overflow-x:auto}}
